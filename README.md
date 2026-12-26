@@ -1,2 +1,2 @@
-# hostel-and-mess-complain-management-system
-my first collage group project
+# hostel-and-mess-complaint-management-system
+my first college group project
